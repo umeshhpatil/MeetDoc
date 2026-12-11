@@ -190,7 +190,7 @@ Requires Laravel's scheduler (one cron entry running `schedule:run` every minute
 
 ## 15. Decisions made
 - **API auth tokens:** Laravel Sanctum. Bearer tokens for the Flutter app; cookie sessions for the doctor web page and admin panel.
-- **SMS provider:** MSG91, called with Laravel's HTTP client (no SDK). OTPs use MSG91's OTP API; doctor notifications use DLT-approved templates in English, Hindi and Marathi. Code it behind an `SmsSender` interface with a `log` driver for local development.
+- **SMS provider:** MSG91, called with Laravel's HTTP client (no SDK). Our server generates and checks OTPs (`otp_codes` table) and MSG91's Flow API only delivers them; OTPs and doctor notifications use DLT-approved templates in English, Hindi and Marathi. Code it behind an `SmsSender` interface with a `log` driver for local development.
 - **Database:** MySQL 8 for development and tests (no SQLite), so the generated-column index and row locking behave as in production. Databases `meetdoc` and `meetdoc_test`.
 - **Flutter extras:** `url_launcher` for Google Maps; `flutter_localizations` for languages.
 

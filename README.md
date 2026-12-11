@@ -8,7 +8,7 @@ The full plan is in [MeetDoc-MVP.md](MeetDoc-MVP.md).
 | Folder | What | Status |
 |---|---|---|
 | `app/` | MR app (Flutter, Android) | v0.1 early access: works on built-in demo data |
-| backend | Laravel API + doctor web | not started |
+| `backend/` | Laravel 13 API (MySQL 8, Sanctum, MSG91) | week 1 done: schema, OTP login, MR / doctor / assistant profiles |
 
 ## MR app v0.1 (early access)
 
@@ -38,3 +38,34 @@ flutter build apk --release
 
 Release builds are signed with the upload key named in `app/android/key.properties`
 (not in git). Without that file, release builds use the debug key.
+
+## Backend (week 1)
+
+Laravel 13 on PHP 8.3 and MySQL 8. All times are IST.
+
+Done:
+- Full schema from the spec, including the double-booking guard in MySQL
+- Phone OTP login: hashed 6-digit codes, 5-minute expiry, single use, 5 tries per code,
+  send limits of 1/min and 5/hour per phone and 20/hour per IP; consent recorded at sign-up
+- Sanctum tokens for the app; logout; blocked accounts lose access
+- MR profile, doctor profile (with Google Maps directions link), assistants (invite by SMS,
+  remove, one assistant can work for several doctors), push token saving
+- 8 demo doctors in Kothrud (`php artisan db:seed`), the same as the app's demo data
+
+API (all under `/api`): `POST auth/otp/send`, `POST auth/otp/verify`, `POST auth/logout`,
+`GET|PATCH me`, `POST devices`, `PUT mr/profile`, `GET|PUT doctor/profile`,
+`GET|POST doctor/assistants`, `DELETE doctor/assistants/{id}`.
+
+### Run locally
+
+```bash
+cd backend
+composer install
+cp .env.example .env        # then set DB_PASSWORD
+php artisan key:generate
+php artisan migrate --seed
+php artisan serve
+```
+
+With `SMS_DRIVER=log`, OTP codes are written to `storage/logs/laravel.log` instead of being sent.
+Tests use the MySQL database `meetdoc_test`: `php artisan test`.
