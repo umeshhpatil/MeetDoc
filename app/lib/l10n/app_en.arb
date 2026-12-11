@@ -1,0 +1,240 @@
+{
+  "@@locale": "en",
+  "appTitle": "MeetDoc",
+  "earlyAccess": "Early access · demo data",
+  "loginHeadline": "Book doctor visits without the waiting room",
+  "loginSub": "Log in with your mobile number. We'll send a 6-digit code.",
+  "mobileNumber": "Mobile number",
+  "sendCode": "Send code",
+  "invalidPhone": "Enter a 10-digit mobile number",
+  "enterCode": "Enter the code sent to {phone}",
+  "@enterCode": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "demoCodeHint": "Early access: any 6 digits work, for example 123456.",
+  "invalidCode": "Enter all 6 digits",
+  "consent": "I agree to the Privacy Policy and to MeetDoc using my number to send codes and visit updates.",
+  "consentNeeded": "Please accept the Privacy Policy to continue",
+  "verifyContinue": "Verify and continue",
+  "changeNumber": "Change number",
+  "setupTitle": "About you",
+  "setupSub": "Doctors see your name and company with each request.",
+  "fullName": "Full name",
+  "company": "Company",
+  "territory": "Territory",
+  "employeeCode": "Employee code (optional)",
+  "requiredField": "Required",
+  "continueLabel": "Continue",
+  "navToday": "Today",
+  "navSearch": "Search",
+  "navVisits": "My visits",
+  "navProfile": "Profile",
+  "todaysPlan": "Today's plan",
+  "planSummary": "{confirmed} confirmed · {pending} waiting for reply",
+  "@planSummary": {
+    "placeholders": {
+      "confirmed": {
+        "type": "int"
+      },
+      "pending": {
+        "type": "int"
+      }
+    }
+  },
+  "noVisitsToday": "No confirmed visits today.",
+  "outcomePrompt": "{count} past visit(s) need an outcome.",
+  "@outcomePrompt": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mark": "Mark",
+  "directions": "Directions",
+  "slotLength": "{minutes} min slot",
+  "@slotLength": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderAt": "Reminder at {time}",
+  "@reminderAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "findDoctor": "Find a doctor",
+  "searchHint": "Name, specialty or area",
+  "allAreas": "All areas",
+  "noResults": "No doctors match your search.",
+  "nextOpen": "Next open: {slot}",
+  "@nextOpen": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "noOpenSlots": "No open slots in the next 2 weeks",
+  "notAccepting": "Not accepting MR visits right now",
+  "verified": "Verified",
+  "slotMinutes": "{minutes} min slots",
+  "@slotMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "pickDay": "Pick a day",
+  "dayBlocked": "Blocked",
+  "dayFull": "Full",
+  "visitsTaken": "{taken} of {max} MR visits taken",
+  "@visitsTaken": {
+    "placeholders": {
+      "taken": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "noSlotsDay": "No open slots on this day.",
+  "legendOpen": "Open",
+  "legendTaken": "Taken or held",
+  "heldNote": "{date}, {time}. Held for you until the doctor replies.",
+  "@heldNote": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "requestSlot": "Request this slot",
+  "selectSlot": "Select a time",
+  "confirmRequest": "Confirm request",
+  "dateLabel": "Date",
+  "timeLabel": "Time",
+  "clinicLabel": "Clinic",
+  "whatNext": "What happens next",
+  "step1Title": "Slot is held for you",
+  "step1Body": "No other MR can request this time while the doctor decides.",
+  "step2Title": "Doctor replies",
+  "step2Body": "Approve, decline or suggest a new time. You get a notification.",
+  "step3Title": "No reply by {time}?",
+  "@step3Title": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "step3Body": "The request expires and the slot is released.",
+  "sendRequest": "Send request",
+  "changeTime": "Change time",
+  "requestSent": "Request sent to {doctor}",
+  "@requestSent": {
+    "placeholders": {
+      "doctor": {
+        "type": "String"
+      }
+    }
+  },
+  "slotJustTaken": "Sorry, that slot was just taken. Pick another time.",
+  "myVisits": "My visits",
+  "filterAll": "All",
+  "filterAction": "Action needed",
+  "filterPending": "Pending",
+  "filterConfirmed": "Confirmed",
+  "filterPast": "Past",
+  "noVisits": "Nothing here yet.",
+  "statusPending": "Pending",
+  "statusApproved": "Confirmed",
+  "statusCounter": "New time suggested",
+  "statusDeclined": "Declined",
+  "statusCancelled": "Cancelled",
+  "statusCompleted": "Completed",
+  "statusNoShow": "Not held",
+  "statusExpired": "Expired",
+  "statusOutcome": "Outcome needed",
+  "youAsked": "You asked for {slot}.",
+  "@youAsked": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "doctorSuggests": "Doctor suggests {slot}.",
+  "@doctorSuggests": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "reject": "Reject",
+  "acceptNewTime": "Accept new time",
+  "notHeld": "Not held",
+  "completedNote": "Completed + note",
+  "cancel": "Cancel",
+  "cancelVisitQ": "Cancel this visit?",
+  "keep": "Keep",
+  "expiresNote": "Expires at slot time if no reply",
+  "doctorApproved": "{doctor} approved your visit",
+  "@doctorApproved": {
+    "placeholders": {
+      "doctor": {
+        "type": "String"
+      }
+    }
+  },
+  "doctorSuggested": "{doctor} suggested a new time",
+  "@doctorSuggested": {
+    "placeholders": {
+      "doctor": {
+        "type": "String"
+      }
+    }
+  },
+  "proposalTaken": "That time is no longer free, so the request was declined.",
+  "view": "View",
+  "howDidItGo": "How did it go?",
+  "completed": "Completed",
+  "whyNotHeld": "Why was it not held?",
+  "iCouldntMakeIt": "I couldn't make it",
+  "doctorUnavailable": "Doctor was not available",
+  "chooseReason": "Choose a reason",
+  "visitNote": "Visit note",
+  "privateNote": "Only you can see this",
+  "noteHint": "What did you discuss?",
+  "noteHelp": "Optional. No patient details, please.",
+  "save": "Save",
+  "profile": "Profile",
+  "edit": "Edit",
+  "work": "Work",
+  "settings": "Settings",
+  "language": "Language",
+  "pushNotifications": "Push notifications",
+  "reminders": "Remind me 1 hour before a visit",
+  "privacyPolicy": "Privacy policy",
+  "logout": "Log out",
+  "languageSub": "Choose the language for the app, notifications and SMS.",
+  "moreLanguages": "More Indian languages can be added after the pilot.",
+  "namesStay": "Doctor names, clinics and addresses stay as entered.",
+  "mapsError": "Couldn't open Google Maps.",
+  "demoNotice": "This early-access version uses demo doctors and resets when you close the app. A pretend doctor replies to your requests in a few seconds."
+}
